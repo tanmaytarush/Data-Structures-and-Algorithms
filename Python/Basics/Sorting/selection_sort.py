@@ -26,17 +26,13 @@ Space -> O(1)
 class Solution:
     def selectionSort(self, arr):
         n = len(arr)
-
-        for i in range(n-1):
+        for i in range(n):
             minimum = i
             for j in range(i+1, n):
-                if(arr[j] < arr[minimum]):
+                if arr[j] < arr[minimum]:
                     minimum = j
 
-            temp = arr[i]
-            arr[i] = arr[minimum]
-            arr[minimum] = temp
-
+            arr[i], arr[minimum] = arr[minimum], arr[i]
         return arr
 
 

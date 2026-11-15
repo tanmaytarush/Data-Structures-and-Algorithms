@@ -132,8 +132,8 @@ for di, dj in DIRS:
 
 # Transpose / rotate matrix 90 deg clockwise
 mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-transposed = [list(row) for row in zip(*mat)]
-rotated = [list(row) for row in zip(*mat[::-1])]   # [[7,4,1],[8,5,2],[9,6,3]]
+transposed = [list(row) for row in zip(*mat)]  # transpose rows and columns
+rotated = [list(row) for row in zip(*mat[::-1])]   # [[7,4,1],[8,5,2],[9,6,3]] transpose + reverse rows to rotate
 
 # Flatten
 flat = [x for row in mat for x in row]
