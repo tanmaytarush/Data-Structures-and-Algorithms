@@ -77,11 +77,13 @@ class Solution:
         pivot = arr[high]
         smallestIndex = low
 
+        # Every scanned value compared
         for current in range(low, high):
+            # Only keeping the smaller ones
             if(arr[current] <= pivot):
                 arr[current], arr[smallestIndex] = arr[smallestIndex], arr[current]
                 smallestIndex += 1
-
+        # Putting pivot right after the smaller ones
         arr[smallestIndex], arr[high] = arr[high], arr[smallestIndex]
         return smallestIndex
 

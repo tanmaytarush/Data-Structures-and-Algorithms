@@ -65,7 +65,7 @@ class Solution:
         index = left
         left_index = 0
         right_index = 0
-            
+
         while(left_index<n and right_index<m):
             if(left_part[left_index] <= right_part[right_index]):
                 arr[index] = left_part[left_index]
