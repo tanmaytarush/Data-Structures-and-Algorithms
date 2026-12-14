@@ -20,6 +20,17 @@ My DSA practice, notes and solutions, organised by topic. Problems are grouped f
 └── atcoder_contests/    # AtCoder Beginner Contest (ABC) submissions
 ```
 
+### 🛠️ Practice log (`tools/dsa.py`)
+
+New Python work is logged with a small command, `dsa`: one file per problem, GFG and LeetCode links side by side, and revision dates in `dsa_log.csv`.
+
+| Folder | What |
+| --- | --- |
+| `Python/GFG_Course/<topic>/` | GFG *DSA in Python* course problems, with the matching LeetCode problem linked in the header |
+| `Python/Leetcode/<topic>/` | LeetCode-only problems |
+| `atcoder_contests/abc_<n>/` | One folder per contest |
+| `dsa_log.csv` | Every problem: links, status, solved date, next revision |
+
 ---
 
 ## 🧱 C++ Track
